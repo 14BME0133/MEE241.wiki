@@ -1,3 +1,4 @@
 
 ***
-[itsN1X](http://github.com/itsN1X)
+[2016 © itsN1X](http://github.com/itsN1X)
+-
